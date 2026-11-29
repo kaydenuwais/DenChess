@@ -1,0 +1,6 @@
+{
+  "name": "Slate Chess",
+  "description": "Native Kotlin & Jetpack Compose chess app with complete FIDE rules, Alpha-Beta AI, and Pass & Play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
